@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="72dp"
+    android:layout_height="72dp"
+    android:layout_margin="4dp">
+
+    <!-- 실제 썸네일 또는 + 버튼 배경 -->
+    <ImageView
+        android:id="@+id/ivThumb"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:background="#333333" />
+
+    <!-- + 타일일 때 중앙에 보이는 텍스트 -->
+    <TextView
+        android:id="@+id/tvPlus"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="+"
+        android:textSize="28sp"
+        android:textColor="#FFFFFF"
+        android:visibility="gone" />
+
+    <!-- 사진 썸네일일 때 우측 상단 - 버튼 -->
+    <TextView
+        android:id="@+id/tvMinus"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_gravity="top|end"
+        android:gravity="center"
+        android:background="@android:color/holo_red_dark"
+        android:text="-"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:visibility="gone" />
+
+</FrameLayout>
